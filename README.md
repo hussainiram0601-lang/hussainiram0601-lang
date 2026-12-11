@@ -97,11 +97,9 @@ I'm **Iram Hussain** (he/him), a fourth-year **B.Tech Computer Science Engineeri
 <h2 align="center">📈 GitHub Activity Graph</h2>
 
 <div align="center">
-
-<a href="https://github.com/hussainiram0601-lang">
-  <img src="https://raw.githubusercontent.com/hussainiram0601-lang/hussainiram0601-lang/output/activity-graph.svg" width="100%" alt="Iram Hussain GitHub Activity Graph" />
-</a>
-
+  <a href="https://github.com/hussainiram0601-lang">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hussainiram0601-lang&bg_color=0d1117&color=00D9FF&line=7F00FF&point=00D9FF&area=true&hide_border=true" width="100%" alt="Iram Hussain GitHub Activity Graph" />
+  </a>
 </div>
 
 
