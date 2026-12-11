@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:00C6FF,100:00E5FF&height=200&section=header&text=Iram%20Hussain&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Machine%20Learning%20Intern%20%7C%20Aspiring%20Data%20Scientist&descAlignY=55&descSize=18" width="100%" />
@@ -101,7 +100,7 @@ I'm **Iram Hussain** (he/him), a fourth-year **B.Tech Computer Science Engineeri
 
 <a href="https://github.com/hussainiram0601-lang">
   <img
-    src="https://github-readme-activity-graph-sandy-two.ashutosh-dwivedi0710.workers.dev/graph?username=hussainiram0601-lang&bg_color=0d1117&color=00d9ff&line=7f00ff&point=00e5ff&area=true&hide_border=true&custom_title=Iram%20Hussain's%20GitHub%20Activity"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=hussainiram0601-lang&bg_color=0d1117&color=00d9ff&line=7f00ff&point=00e5ff&area=true&hide_border=true&custom_title=Iram%20Hussain's%20GitHub%20Activity"
     width="100%"
     alt="Iram Hussain GitHub Activity Graph"
   />
