@@ -18,12 +18,20 @@ jobs:
     timeout-minutes: 20
 
     steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
       - name: Generate Pac-Man Animation
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: hussainiram0601-lang
           games: "pacman"
           hide_month_labels: "false"
+
+      - name: Generate GitHub Activity Graph
+        run: node scripts/generate-activity-graph.mjs
+        env:
+          GITHUB_USERNAME: hussainiram0601-lang
 
       - name: Publish SVG to Output Branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
